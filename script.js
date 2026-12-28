@@ -205,9 +205,6 @@ function photoGallery() {
 
   render(`
     <div class="panel">
-      <button class="secondary back" onclick="memoriesPage()">
-        ← Back to memories
-      </button>
       <div class="center">
         <div class="eyebrow">Little moments, big memories</div>
         <h1>Kuch photos 📸</h1>
@@ -224,6 +221,11 @@ function photoGallery() {
           <source src="images/video1.MP4" type="video/mp4">
           Your browser does not support this video.
         </video>
+      </div>
+      <div class="actions">
+        <button class="secondary" onclick="memoriesPage(); startMusic()">
+          ← Back to memories
+        </button>
       </div>
     </div>
   `);
